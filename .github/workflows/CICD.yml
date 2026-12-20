@@ -26,6 +26,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: deploy on the new repo
-        run: "Deploying to the artifactory"
+        run: echo "Deploying to the artifactory"
 
   

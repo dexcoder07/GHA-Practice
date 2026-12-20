@@ -1,0 +1,21 @@
+#This goal of this file is to check if someone changes the python file, then the new syntax is correct or not it will check.
+
+name: Auto Linter
+
+on:
+    push:
+        paths: "*.py"
+
+    
+
+jobs:
+  
+  code:
+    runs-on: ubuntu-latest
+
+    steps:
+        - name: Code Checkout/Clone
+          uses: actions/checkout@v4
+        
+        - name: Install Linter
+          uses: pip install ruff

@@ -15,7 +15,7 @@ jobs:
 
     steps:
         - name: Code Checkout/Clone
-          uses: actions/checkout@v4
+          uses: actions/checkout@v7
         
         - name: Install Linter
           uses: pip install ruff

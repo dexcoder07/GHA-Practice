@@ -1,0 +1,21 @@
+name: Docker Image Build & Publish
+
+on:
+    workflow_dispatch:
+
+jobs:
+
+    build:
+        runs-on: ubuntu-latest
+
+        steps:
+            
+            - name: Git code checkout
+              uses: actions/checkout@v4
+
+            - name: Dockerfile Linter
+              uses: hadolint/hadolint-action@v3.1.0
+              with:
+                dockerfile: Dockerfile
+                failure-threshold: error
+
